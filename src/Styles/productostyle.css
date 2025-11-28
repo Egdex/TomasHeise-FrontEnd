@@ -1,0 +1,55 @@
+/* --- ESTILOS PARA EL MODAL (PÉGALOS AL FINAL) --- */
+
+.modal {
+  /* Fondo oscuro semitransparente */
+  position: fixed; /* ¡Clave! Se queda fijo en la pantalla */
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Oscurito */
+  
+  /* Centrar el contenido */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  
+  /* Asegura que esté por encima de todo */
+  z-index: 1000; 
+}
+
+.modal-content {
+  /* La caja blanca del formulario */
+  background-color: #fff;
+  padding: 20px 30px;
+  border-radius: 8px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  width: 90%;
+  max-width: 500px; /* Límite de ancho */
+}
+
+.modal-actions {
+  /* Para los botones de "Guardar" y "Cancelar" */
+  display: flex;
+  justify-content: flex-end; /* Alinea a la derecha */
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* (Opcional) Estilos para los inputs dentro del modal */
+.modal-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.modal-content form label {
+  display: flex;
+  flex-direction: column; /* El label arriba, el input abajo */
+}
+.modal-content form input,
+.modal-content form select {
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
